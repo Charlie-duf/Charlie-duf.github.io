@@ -354,3 +354,10 @@ html {
             transform: translateY(0vh) translateX(110vw) scale(0.45);
   }
 }
+
+.avatar {
+  vertical-align: middle;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
